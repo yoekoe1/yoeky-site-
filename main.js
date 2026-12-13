@@ -28,7 +28,7 @@ document.addEventListener('DOMContentLoaded',function(){
       history.replaceState(null,'',a.getAttribute('href'));
     });
   });
-  var items=document.querySelectorAll('.kop, .kaart, .stap, .cijfer, .doelgroepen span, .trechter > div, .faq .vraag, .cta, .hero-grid > div > *, .melding, .teller, #over .wrap > *');
+  var items=document.querySelectorAll('.kop, .kaart, .stap, .cijfer, .doelgroepen a, .trechter > div, .faq .vraag, .cta, .hero-grid > div > *, .melding, .teller, #over .wrap > *');
   if(!rust&&'IntersectionObserver' in window){
     items.forEach(function(el){el.classList.add('reveal')});
     var groepen=new Map();

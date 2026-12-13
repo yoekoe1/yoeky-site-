@@ -14,7 +14,7 @@
 <meta property="og:url" content="https://yoeky.nl/">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://yoeky.nl/">
-<link rel="stylesheet" href="styles.css?v=8">
+<link rel="stylesheet" href="styles.css?v=9">
 <style id="kritiek">:root{--groen:#1F3D34;--goud:#C9A227;--goud-tekst:#8A6D10;--licht:#E3ECE7;--creme:#F5F3EE;--tekst:#1C1C1C;--tekst2:#3A4A44;--lijn:#D8DED9;--radius:14px}
 *{box-sizing:border-box}
 html{scroll-behavior:auto}
@@ -71,7 +71,7 @@ h3{font-size:20px;color:var(--groen);margin:0 0 8px}
 .stap:before{content:counter(stap);display:flex;width:46px;height:46px;border-radius:50%;background:var(--groen);color:var(--goud);font-weight:700;font-size:19px;align-items:center;justify-content:center;margin-bottom:16px}
 .stap p{color:var(--tekst2);margin:0}
 .doelgroepen{display:flex;flex-wrap:wrap;gap:10px}
-.doelgroepen span{background:#fff;border:1px solid var(--lijn);border-radius:999px;padding:10px 18px;color:var(--groen);font-weight:500}
+.doelgroepen span,.doelgroepen a{text-decoration:none;cursor:pointer;background:#fff;border:1px solid var(--lijn);border-radius:999px;padding:10px 18px;color:var(--groen);font-weight:500}
 .leeg{border:2px dashed var(--lijn);border-radius:var(--radius);padding:40px;text-align:center;color:var(--tekst2)}
 .cta{background:var(--groen);color:var(--creme);text-align:center;border-radius:24px;padding:72px 28px;margin:0 22px}
 .cta h2{color:var(--creme)}
@@ -116,8 +116,8 @@ section,[id]{scroll-margin-top:84px}
 .menu a{transition:color .25s ease}
 .kaart{transition:transform .6s ease,box-shadow .6s ease,border-color .6s ease}
 .kaart:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(31,61,52,.10)}
-.doelgroepen span{transition:background-color .3s ease,color .3s ease}
-.doelgroepen span:hover{background:var(--groen);color:var(--creme)}
+.doelgroepen span,.doelgroepen a{text-decoration:none;cursor:pointer;transition:background-color .3s ease,color .3s ease}
+.doelgroepen a:hover{background:var(--groen);color:var(--creme)}
 .reveal{opacity:0;transform:translateY(40px);transition:opacity 1.4s ease,transform 1.4s cubic-bezier(.16,.8,.24,1)}
 .reveal.zichtbaar{opacity:1;transform:none}
 header{transition:box-shadow .3s ease}
@@ -303,11 +303,11 @@ header.gescrold{box-shadow:0 6px 20px rgba(0,0,0,.15)}
 <p class="intro">Of je nu op grote schaal wilt benaderen, op zoek bent naar nieuwe leads of gewoon je netwerk wilt laten groeien. Yoeky helpt je van eerste connectieverzoek tot nieuwe klant.</p>
 </div>
 <div class="doelgroepen">
-<span>Je wilt veel mensen tegelijk bereiken</span>
-<span>Je zoekt nieuwe leads</span>
-<span>Je wilt je netwerk uitbreiden</span>
-<span>Je wilt groeien met LinkedIn-marketing</span>
-<span>Je wilt van connectie naar klant</span>
+<a href="#contact">Je wilt veel mensen tegelijk bereiken</a>
+<a href="#contact">Je zoekt nieuwe leads</a>
+<a href="#contact">Je wilt je netwerk uitbreiden</a>
+<a href="#contact">Je wilt groeien met LinkedIn-marketing</a>
+<a href="#contact">Je wilt van connectie naar klant</a>
 </div>
 <div class="trechter">
 <div><strong>Connectieverzoek</strong><span>de eerste kennismaking</span></div>
@@ -395,6 +395,6 @@ header.gescrold{box-shadow:0 6px 20px rgba(0,0,0,.15)}
 </div>
 </footer>
 
-<script src="main.js?v=8" defer></script>
+<script src="main.js?v=9" defer></script>
 </body>
 </html>
