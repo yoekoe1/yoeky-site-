@@ -14,7 +14,7 @@
 <meta property="og:url" content="https://yoeky.nl/">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://yoeky.nl/">
-<link rel="stylesheet" href="styles.css?v=9">
+<link rel="stylesheet" href="styles.css?v=10">
 <style id="kritiek">:root{--groen:#1F3D34;--goud:#C9A227;--goud-tekst:#8A6D10;--licht:#E3ECE7;--creme:#F5F3EE;--tekst:#1C1C1C;--tekst2:#3A4A44;--lijn:#D8DED9;--radius:14px}
 *{box-sizing:border-box}
 html{scroll-behavior:auto}
@@ -161,6 +161,13 @@ header.gescrold{box-shadow:0 6px 20px rgba(0,0,0,.15)}
 .teller span{color:#C8D3CE;font-size:14px}
 .voorbeeld{margin:2px 0 0;font-size:12px;color:var(--tekst2);text-align:right}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-beeld{max-width:460px}}
+.pilot{display:flex;align-items:center;justify-content:space-between;gap:24px;background:var(--groen);border-radius:var(--radius);padding:24px 30px;margin-bottom:34px}
+.pilot strong{display:block;color:var(--goud);font-family:"Manrope",system-ui,sans-serif;font-size:19px;margin-bottom:4px}
+.pilot span{color:#C8D3CE;font-size:15px}
+.pilot .btn{flex:none}
+.pakket h3{font-size:24px;margin-bottom:4px}
+.pakket .plus{margin:16px 0 -10px;font-size:14px;font-weight:600;color:var(--groen)}
+@media(max-width:720px){.pilot{flex-direction:column;align-items:flex-start}}
 </style>
 </head>
 <body>
@@ -250,30 +257,36 @@ header.gescrold{box-shadow:0 6px 20px rgba(0,0,0,.15)}
 <div class="wrap">
 <div class="kop">
 <p class="label">Pakketten</p>
-<h2>Drie pakketten, één aanpak.</h2>
-<p class="intro">Elk pakket start met een pilot van drie maanden, inclusief kennismaking en maandelijkse evaluatie.</p>
+<h2>Kies het tempo dat bij je past.</h2>
+<p class="intro">Elk pakket begint met een persoonlijke kennismaking. Daarna kies je hoeveel mensen we per maand benaderen en hoeveel we voor je opvolgen.</p>
+</div>
+<div class="pilot">
+<div><strong>Start met een pilot van drie maanden</strong><span>Genoeg tijd om resultaat te zien. Daarna loopt het per kwartaal door, met een opzegtermijn van één maand.</span></div>
+<a href="#contact" class="btn btn-goud">Start je pilot</a>
 </div>
 <div class="grid3">
 <div class="kaart pakket">
-<div class="aantal">250 connectieverzoeken per maand</div>
 <h3>Start</h3>
-<p>Voor wie rustig wil starten of een kleine, specifieke doelgroep heeft.</p>
-<ul><li>Doelgroep en bericht samen bepaald</li><li>Persoonlijk welkomstbericht</li><li>Maandelijkse evaluatie</li></ul>
+<div class="aantal">250 connectieverzoeken per maand</div>
+<p>Voor wie LinkedIn rustig wil uitproberen.</p>
+<ul><li>Eén doelgroep</li><li>Persoonlijk welkomstbericht</li><li>Maandelijks rapport met de cijfers</li><li>Evaluatie per e-mail</li></ul>
 <a href="#contact" class="btn btn-rand">Vraag offerte aan</a>
 </div>
 <div class="kaart pakket uitgelicht">
 <span class="badge">Meest gekozen</span>
-<div class="aantal">500 connectieverzoeken per maand</div>
 <h3>Groei</h3>
-<p>Voor ondernemers die structureel hun netwerk willen laten groeien.</p>
-<ul><li>Doelgroep en bericht samen bepaald</li><li>Persoonlijk welkomstbericht</li><li>Maandelijkse evaluatie</li></ul>
+<div class="aantal">500 connectieverzoeken per maand</div>
+<p>Voor wie structureel wil groeien.</p>
+<p class="plus">Alles uit Start, plus</p>
+<ul><li>Twee doelgroepen</li><li>Automatische opvolging na het welkomstbericht</li><li>Rapport om de twee weken</li><li>Maandelijks evaluatiegesprek</li></ul>
 <a href="#contact" class="btn btn-primair">Vraag offerte aan</a>
 </div>
 <div class="kaart pakket">
-<div class="aantal">750 connectieverzoeken per maand</div>
 <h3>Versnel</h3>
-<p>Voor wie snel resultaat wil of meerdere doelgroepen tegelijk benadert.</p>
-<ul><li>Doelgroep en bericht samen bepaald</li><li>Persoonlijk welkomstbericht</li><li>Maandelijkse evaluatie</li></ul>
+<div class="aantal">750 connectieverzoeken per maand</div>
+<p>Voor wie snel en breed wil bereiken.</p>
+<p class="plus">Alles uit Groei, plus</p>
+<ul><li>Drie doelgroepen</li><li>Twee opvolgberichten</li><li>Wekelijkse statusupdate</li><li>Twee varianten van je bericht testen</li><li>Advies over je LinkedIn-profiel</li></ul>
 <a href="#contact" class="btn btn-rand">Vraag offerte aan</a>
 </div>
 </div>
@@ -395,6 +408,6 @@ header.gescrold{box-shadow:0 6px 20px rgba(0,0,0,.15)}
 </div>
 </footer>
 
-<script src="main.js?v=9" defer></script>
+<script src="main.js?v=10" defer></script>
 </body>
 </html>
