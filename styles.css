@@ -126,3 +126,21 @@ header.gescrold{box-shadow:0 6px 20px rgba(0,0,0,.15)}
 .trechter>div:last-child strong{color:var(--goud)}
 .trechter>div:last-child span{color:#C8D3CE}
 @media(max-width:720px){.trechter{grid-template-columns:1fr 1fr}.trechter>div:nth-child(3){border-left:0}.trechter>div:nth-child(n+3){border-top:1px solid var(--lijn)}.trechter>div:after{display:none}}
+.hero-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(36px,4.6vw,56px)}
+.hero-punten{list-style:none;padding:0;margin:30px 0 0;display:flex;flex-wrap:wrap;gap:10px 24px}
+.hero-punten li{position:relative;padding-left:26px;color:var(--tekst2);font-size:15px}
+.hero-punten li:before{content:"";position:absolute;left:2px;top:7px;width:12px;height:7px;border-left:2px solid var(--goud);border-bottom:2px solid var(--goud);transform:rotate(-45deg)}
+.hero-beeld{position:relative;background:var(--licht);border-radius:24px;padding:34px 28px 26px;display:grid;gap:14px}
+.melding{background:#fff;border:1px solid var(--lijn);border-radius:14px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start;box-shadow:0 8px 24px rgba(31,61,52,.07)}
+.melding strong{display:block;font-size:14px;color:var(--groen)}
+.melding span{font-size:13px;color:var(--tekst2);line-height:1.5}
+.m2{margin-left:26px}.m3{margin-right:26px}
+.avatar{flex:none;width:38px;height:38px;border-radius:50%;background:var(--groen);color:var(--goud)!important;font-weight:700;font-size:13px!important;display:flex;align-items:center;justify-content:center}
+.a2{background:var(--goud);color:var(--groen)!important}
+.a3{background:#3A5A50;color:var(--creme)!important}
+.teller{background:var(--groen);border-radius:14px;padding:16px 18px;display:flex;align-items:baseline;gap:10px}
+.teller strong{font-family:"Manrope",system-ui,sans-serif;font-size:30px;color:var(--goud)}
+.teller span{color:#C8D3CE;font-size:14px}
+.voorbeeld{margin:2px 0 0;font-size:12px;color:var(--tekst2);text-align:right}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-beeld{max-width:460px}}
