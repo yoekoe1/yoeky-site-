@@ -1,8 +1,15 @@
 function glij(doelY){
-  var startY=window.scrollY,afstand=doelY-startY,duur=Math.min(1800,Math.max(1100,Math.abs(afstand)*0.5)),t0=null;
-  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){window.scrollTo(0,doelY);return;}
+  var el=document.scrollingElement||document.documentElement;
+  var startY=window.pageYOffset||el.scrollTop,afstand=doelY-startY;
+  var duur=Math.min(1800,Math.max(1100,Math.abs(afstand)*0.5));
+  var t0=performance.now();
   function ease(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
-  function stap(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/duur,1);window.scrollTo(0,startY+afstand*ease(p));if(p<1)requestAnimationFrame(stap);}
+  function stap(){
+    var p=Math.min((performance.now()-t0)/duur,1);
+    var y=Math.round(startY+afstand*ease(p));
+    el.scrollTop=y;window.scrollTo(0,y);
+    if(p<1)requestAnimationFrame(stap);
+  }
   requestAnimationFrame(stap);
 }
 document.addEventListener('DOMContentLoaded',function(){
