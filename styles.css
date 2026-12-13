@@ -116,3 +116,13 @@ header.gescrold{box-shadow:0 6px 20px rgba(0,0,0,.15)}
 .antwoord>div{overflow:hidden}
 .antwoord p{color:var(--tekst2);margin:0;padding:0 24px 22px}
 .vraag.open .antwoord{grid-template-rows:1fr}
+.trechter{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:44px;background:#fff;border:1px solid var(--lijn);border-radius:var(--radius);overflow:hidden}
+.trechter>div{padding:24px 26px;position:relative;display:grid;gap:4px}
+.trechter>div+div{border-left:1px solid var(--lijn)}
+.trechter>div:not(:last-child):after{content:"";position:absolute;right:-9px;top:50%;width:16px;height:16px;background:#fff;border-top:1px solid var(--lijn);border-right:1px solid var(--lijn);transform:translateY(-50%) rotate(45deg);z-index:1}
+.trechter strong{font-family:"Manrope",system-ui,sans-serif;font-size:19px;color:var(--groen)}
+.trechter span{font-size:15px;color:var(--tekst2)}
+.trechter>div:last-child{background:var(--groen)}
+.trechter>div:last-child strong{color:var(--goud)}
+.trechter>div:last-child span{color:#C8D3CE}
+@media(max-width:720px){.trechter{grid-template-columns:1fr 1fr}.trechter>div:nth-child(3){border-left:0}.trechter>div:nth-child(n+3){border-top:1px solid var(--lijn)}.trechter>div:after{display:none}}
