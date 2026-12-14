@@ -164,3 +164,19 @@ footer.voet8{background:var(--groen);border-top:4px solid var(--goud);margin-top
 .voet8-onder{margin-top:32px;padding-top:18px;border-top:1px solid #2F5248;font-size:13px;color:#8FA39B}
 #contact{padding-bottom:72px}
 @media(max-width:720px){.voet8-links{text-align:left;gap:32px}}
+.tekstpagina ul{padding-left:22px;color:var(--tekst2)}
+.tekstpagina .intro{font-size:19px;color:var(--tekst2)}
+.tekstpagina a{color:var(--groen);font-weight:600}
+.tekstpagina .btn-goud{color:var(--groen)}
+header .nav .btn{padding:10px 20px;font-size:15px}
+.cta-blok{margin-top:56px;background:var(--groen);color:var(--creme);border-radius:18px;padding:32px;border-top:4px solid var(--goud)}
+.cta-blok h2{color:var(--creme);margin-top:0}
+.cta-blok p{color:#C8D3CE}
+.bloglijst{display:grid;gap:16px;margin-top:24px}
+.bloglijst a{display:block;background:#fff;border:1px solid var(--lijn);border-radius:14px;padding:22px 24px;text-decoration:none;transition:border-color .4s ease}
+.bloglijst a:hover{border-color:var(--goud)}
+.bloglijst h2{margin:0 0 6px;font-size:20px;color:var(--groen)}
+.bloglijst p{margin:0;color:var(--tekst2);font-weight:400}
+.dienstlinks{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px}
+.dienstlinks a{background:#fff;border:1px solid var(--lijn);border-radius:999px;padding:9px 16px;color:var(--groen);text-decoration:none;font-weight:500;font-size:15px}
+.dienstlinks a:hover{border-color:var(--goud)}
