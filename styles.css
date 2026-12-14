@@ -166,7 +166,7 @@ footer.voet8{background:var(--groen);border-top:4px solid var(--goud);margin-top
 @media(max-width:720px){.voet8-links{text-align:left;gap:32px}}
 .tekstpagina ul{padding-left:22px;color:var(--tekst2)}
 .tekstpagina .intro{font-size:19px;color:var(--tekst2)}
-.tekstpagina a{color:var(--groen);font-weight:600}
+.tekstpagina a:not(.btn){color:var(--groen);font-weight:600}
 .tekstpagina .btn-goud{color:var(--groen)}
 header .nav .btn{padding:10px 20px;font-size:15px}
 .cta-blok{margin-top:56px;background:var(--groen);color:var(--creme);border-radius:18px;padding:32px;border-top:4px solid var(--goud)}
