@@ -152,3 +152,15 @@ header.gescrold{box-shadow:0 6px 20px rgba(0,0,0,.15)}
 .pakket .plus{margin:16px 0 -10px;font-size:14px;font-weight:600;color:var(--groen)}
 @media(max-width:720px){.pilot{flex-direction:column;align-items:flex-start}}
 .pakket-noot{margin:28px 0 0;text-align:center;color:var(--tekst2);font-size:15px}
+footer.voet8{background:var(--groen);border-top:4px solid var(--goud);margin-top:0;padding:44px 0 28px;color:#C8D3CE}
+.voet8-rij{display:flex;justify-content:space-between;align-items:flex-start;gap:32px;flex-wrap:wrap}
+.voet8 .logo{color:var(--creme)}
+.voet8-mail{display:block;margin-top:12px;color:#C8D3CE;text-decoration:none;font-size:15px}
+.voet8-mail:hover,.voet8-links a:hover{color:var(--goud)}
+.voet8-links{display:flex;gap:48px;text-align:right}
+.voet8-links div{display:grid;gap:8px;align-content:start}
+.voet8 .logo img{outline:1.5px solid rgba(245,243,238,.25)}
+.voet8-links a{color:#C8D3CE;text-decoration:none;font-size:15px;transition:color .4s ease}
+.voet8-onder{margin-top:32px;padding-top:18px;border-top:1px solid #2F5248;font-size:13px;color:#8FA39B}
+#contact{padding-bottom:72px}
+@media(max-width:720px){.voet8-links{text-align:left;gap:32px}}
