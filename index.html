@@ -27,7 +27,7 @@
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"Yoeky","url":"https://yoeky.nl/","logo":"https://yoeky.nl/favicon-512.png","image":"https://yoeky.nl/favicon-512.png","email":"info@yoeky.nl","description":"Persoonlijke LinkedIn-outreach en leadgeneratie voor ondernemers. Gerichte connectieverzoeken en opvolging via je eigen LinkedIn-profiel.","areaServed":"NL","serviceType":["LinkedIn-outreach","LinkedIn-leadgeneratie","LinkedIn-marketing"]}
 </script>
 <link rel="canonical" href="https://yoeky.nl/">
-<link rel="stylesheet" href="styles.css?v=23">
+<link rel="stylesheet" href="styles.css?v=24">
 <style id="kritiek">:root{--groen:#1F3D34;--goud:#C9A227;--goud-tekst:#8A6D10;--licht:#E3ECE7;--creme:#F5F3EE;--tekst:#1C1C1C;--tekst2:#3A4A44;--lijn:#D8DED9;--radius:14px}
 *{box-sizing:border-box}
 html{scroll-behavior:auto}
@@ -210,6 +210,34 @@ header .nav .btn{padding:10px 20px;font-size:15px}
 .dienstlinks{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px}
 .dienstlinks a{background:#fff;border:1px solid var(--lijn);border-radius:999px;padding:9px 16px;color:var(--groen);text-decoration:none;font-weight:500;font-size:15px}
 .dienstlinks a:hover{border-color:var(--goud)}
+
+/* prijzen */
+.pakketten{align-items:center}
+.pakket .prijs{font-family:"Manrope",sans-serif;font-weight:800;font-size:40px;color:var(--groen);margin:10px 0 2px;letter-spacing:-1px;line-height:1.1}
+.pakket .prijs small{font-family:"Inter",sans-serif;font-weight:500;font-size:15px;color:var(--tekst2);letter-spacing:0}
+.pakket.uitgelicht{background:var(--groen);color:var(--creme);border:0;padding-top:44px;padding-bottom:44px;transform:scale(1.04);box-shadow:0 18px 40px rgba(31,61,52,.25)}
+.pakket.uitgelicht h3,.pakket.uitgelicht .prijs{color:var(--creme)}
+.pakket.uitgelicht .prijs small,.pakket.uitgelicht p,.pakket.uitgelicht li{color:#C8D3CE}
+.pakket.uitgelicht .plus,.pakket.uitgelicht .aantal{color:var(--goud)}
+.pakket.uitgelicht li:before{border-color:var(--goud)}
+.pakket.uitgelicht .btn-primair{background:var(--goud);color:var(--groen)}
+.pakket-noot a{color:var(--groen);font-weight:600}
+@media(max-width:900px){.pakket.uitgelicht{transform:none}}
+.tabelwrap{background:#fff;border:1px solid var(--lijn);border-radius:18px;overflow-x:auto;margin:28px 0 10px}
+.vgl{width:100%;min-width:620px;border-collapse:collapse;font-size:15px}
+.vgl th{padding:26px 14px 18px;text-align:center;vertical-align:bottom;border-bottom:2px solid var(--groen)}
+.vgl th b{display:block;font-family:"Manrope",sans-serif;font-size:22px;color:var(--groen)}
+.vgl .tp{display:block;font-family:"Manrope",sans-serif;font-weight:800;font-size:32px;color:var(--groen);margin-top:6px}
+.vgl .tpm{font-size:13px;color:var(--tekst2)}
+.vgl td{padding:13px 14px;border-bottom:1px solid var(--lijn);text-align:center;color:var(--tekst2)}
+.vgl td:first-child{text-align:left;color:var(--tekst);padding-left:24px}
+.vgl .hl{background:#FBF6E6}
+.vgl .v{color:var(--groen);font-weight:700}
+.vgl .nvt{opacity:.35}
+.vgl .badge2{display:inline-block;background:var(--goud);color:var(--groen);font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;margin-bottom:8px}
+.vgl .knoppen td{padding:20px 10px;border-bottom:0}
+.vgl .knoppen .btn{padding:11px 18px;font-size:15px}
+.tekstpagina.breed{max-width:960px}
 </style>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="ddd4a148-e330-4810-828c-6634f9d135cd"></script>
 </head>
@@ -294,7 +322,7 @@ header .nav .btn{padding:10px 20px;font-size:15px}
 <div class="kaart"><i class="ti ti-chart-line"></i><h3>Maandelijkse evaluatie</h3><p>Elke maand zie je wat er verstuurd, geaccepteerd en beantwoord is. Waar nodig stellen we doelgroep of bericht bij.</p></div>
 </div>
 </div>
-<div class="wrap dienstlinks"><a href="/linkedin-outreach-uitbesteden.html">LinkedIn-outreach uitbesteden</a><a href="/linkedin-leadgeneratie.html">LinkedIn-leadgeneratie</a><a href="/linkedin-marketing.html">LinkedIn-marketing</a><a href="/blog/">Blog</a></div>
+<div class="wrap dienstlinks"><a href="/linkedin-outreach-uitbesteden.html">LinkedIn-outreach uitbesteden</a><a href="/linkedin-leadgeneratie.html">LinkedIn-leadgeneratie</a><a href="/linkedin-marketing.html">LinkedIn-marketing</a><a href="/tarieven.html">Tarieven</a><a href="/blog/">Blog</a></div>
 </section>
 
 <section id="pakketten">
@@ -302,35 +330,10 @@ header .nav .btn{padding:10px 20px;font-size:15px}
 <div class="kop">
 <p class="label">Pakketten</p>
 <h2>Kies het tempo dat bij je past.</h2>
-<p class="intro">Elk pakket begint met een persoonlijke kennismaking. Daarna kies je hoeveel mensen we per maand benaderen en hoeveel we voor je opvolgen.</p>
+<p class="intro">Heldere maandprijzen. De meeste ondernemers kiezen voor Groei.</p>
 </div>
-<div class="grid3">
-<div class="kaart pakket">
-<h3>Start</h3>
-<div class="aantal">250 connectieverzoeken per maand</div>
-<p>Voor wie LinkedIn rustig wil uitproberen.</p>
-<ul><li>Eén doelgroep</li><li>Persoonlijk welkomstbericht</li><li>Maandelijks rapport met de cijfers</li></ul>
-<a href="#contact" class="btn btn-rand" data-umami-event="Plan kennismaking">Vraag offerte aan</a>
-</div>
-<div class="kaart pakket uitgelicht">
-<span class="badge">Meest gekozen</span>
-<h3>Groei</h3>
-<div class="aantal">500 connectieverzoeken per maand</div>
-<p>Voor wie structureel wil groeien.</p>
-<p class="plus">Alles uit Start, plus</p>
-<ul><li>Twee doelgroepen</li><li>Opvolging na het welkomstbericht</li><li>Rapport om de twee weken</li><li>Maandelijks evaluatiegesprek</li></ul>
-<a href="#contact" class="btn btn-primair" data-umami-event="Plan kennismaking">Vraag offerte aan</a>
-</div>
-<div class="kaart pakket">
-<h3>Versnel</h3>
-<div class="aantal">750 connectieverzoeken per maand</div>
-<p>Voor wie snel en breed wil bereiken.</p>
-<p class="plus">Alles uit Groei, plus</p>
-<ul><li>Wekelijkse statusupdate</li><li>A/B-testing voor betere resultaten</li><li>Advies over je LinkedIn-profiel</li></ul>
-<a href="#contact" class="btn btn-rand" data-umami-event="Plan kennismaking">Vraag offerte aan</a>
-</div>
-</div>
-<p class="pakket-noot">Elk pakket start met een kennismaking en een startperiode van drie maanden, maandelijks gefactureerd. De voorwaarden bespreken we in de offerte.</p>
+<div class="grid3 pakketten"><div class="kaart pakket"><h3>Start</h3><div class="prijs">&euro;149<small> per maand</small></div><div class="aantal">250 connectieverzoeken per maand</div><p>Voor wie LinkedIn rustig wil uitproberen.</p><ul><li>Eén doelgroep</li><li>Persoonlijk welkomstbericht</li><li>Maandelijks rapport met de cijfers</li></ul><a href="#contact" class="btn btn-rand" data-umami-event="Plan kennismaking">Plan kennismaking</a></div><div class="kaart pakket uitgelicht"><span class="badge">Meest gekozen</span><h3>Groei</h3><div class="prijs">&euro;249<small> per maand</small></div><div class="aantal">500 connectieverzoeken per maand</div><p>Voor wie structureel wil groeien.</p><p class="plus">Alles uit Start, plus</p><ul><li>Twee doelgroepen</li><li>Opvolging na het welkomstbericht</li><li>Rapport om de twee weken</li><li>Maandelijks evaluatiegesprek</li></ul><a href="#contact" class="btn btn-primair" data-umami-event="Plan kennismaking">Plan kennismaking</a></div><div class="kaart pakket"><h3>Versnel</h3><div class="prijs">&euro;349<small> per maand</small></div><div class="aantal">750 connectieverzoeken per maand</div><p>Voor wie snel en breed wil bereiken.</p><p class="plus">Alles uit Groei, plus</p><ul><li>Wekelijkse statusupdate</li><li>A/B-testing voor betere resultaten</li><li>Advies over je LinkedIn-profiel</li></ul><a href="#contact" class="btn btn-rand" data-umami-event="Plan kennismaking">Plan kennismaking</a></div></div>
+<p class="pakket-noot">Prijzen excl. btw. Eenmalige opstartfee van &euro;149 en een startperiode van drie maanden. <a href="/tarieven.html">Bekijk alle tarieven</a></p>
 </div>
 </section>
 
@@ -435,7 +438,7 @@ header .nav .btn{padding:10px 20px;font-size:15px}
 <a class="voet8-mail" href="mailto:info@yoeky.nl">info@yoeky.nl</a>
 </div>
 <nav class="voet8-links">
-<div><a href="/linkedin-outreach-uitbesteden.html">LinkedIn-outreach</a><a href="/linkedin-leadgeneratie.html">LinkedIn-leadgeneratie</a><a href="/linkedin-marketing.html">LinkedIn-marketing</a><a href="/blog/">Blog</a></div>
+<div><a href="/linkedin-outreach-uitbesteden.html">LinkedIn-outreach</a><a href="/linkedin-leadgeneratie.html">LinkedIn-leadgeneratie</a><a href="/linkedin-marketing.html">LinkedIn-marketing</a><a href="/tarieven.html">Tarieven</a><a href="/blog/">Blog</a></div>
 <div><a href="/#werkwijze">Werkwijze</a><a href="/#faq">Veelgestelde vragen</a><a href="/algemene-voorwaarden.html">Algemene voorwaarden</a><a href="/privacy.html">Privacyverklaring</a></div>
 </nav>
 </div>
