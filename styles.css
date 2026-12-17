@@ -208,3 +208,4 @@ header .nav .btn{padding:10px 20px;font-size:15px}
 .vgl .knoppen td{padding:20px 10px;border-bottom:0}
 .vgl .knoppen .btn{padding:11px 18px;font-size:15px}
 .tekstpagina.breed{max-width:960px}
+.voet-strak{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 24px;font-size:13px!important;opacity:.6;letter-spacing:.01em}.voet-strak i{font-style:normal;margin:0 6px}
